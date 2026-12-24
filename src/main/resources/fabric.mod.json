@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "papergame_practice",
+  "version": "1.0.0",
+  "name": "PaperGame Practice",
+  "description": "Single-player practice simulation of a two-dispenser number game.",
+  "environment": "client",
+  "entrypoints": { "client": ["practice.papergame.PaperGameClient"] },
+  "depends": { "fabricloader": ">=0.18.4", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}
